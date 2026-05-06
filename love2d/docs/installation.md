@@ -6,7 +6,7 @@ This is an unofficial project. It is not affiliated with OpenAI, Anthropic, LuaJ
 
 ## Codex
 
-Codex reads skills from repository, user, admin, and system locations. For local personal use, copy the `love2d` folder to:
+Codex reads skills from repository, user, admin, and system locations. From the root of the `love2d-game-dev-skills` repository, copy the `love2d` folder to:
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -23,7 +23,7 @@ Codex can invoke skills explicitly or implicitly based on the `description` in `
 
 ## Claude Code
 
-For personal use, copy the folder to:
+From the root of the `love2d-game-dev-skills` repository, copy the folder to:
 
 ```sh
 mkdir -p ~/.claude/skills

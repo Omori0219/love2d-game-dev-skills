@@ -2,6 +2,8 @@
 
 `lua-luajit` is an Agent Skills-compatible skill for AI coding agents such as Codex and Claude Code.
 
+It is distributed as part of the `love2d-game-dev-skills` repository. The sibling `love2d` skill is intended to cover LÖVE / Love2D framework-specific rules.
+
 It provides conservative Lua style, compatibility notes, common pitfalls, and review checks for writing Lua intended for LuaJIT 2.1 / Lua 5.1-compatible runtimes. It is especially useful for game projects such as LÖVE / Love2D projects that use LuaJIT or Lua 5.1-style Lua, where AI agents can accidentally mix in Lua 5.2/5.3/5.4 syntax or fragile Lua patterns.
 
 ## Purpose
@@ -54,7 +56,7 @@ lua-luajit/
 
 ## Codex Setup
 
-For personal use, copy this folder to:
+From the root of this repository, copy this folder to:
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -69,7 +71,7 @@ For a repository-scoped skill, place it under:
 
 ## Claude Code Setup
 
-For personal use, copy this folder to:
+From the root of this repository, copy this folder to:
 
 ```sh
 mkdir -p ~/.claude/skills

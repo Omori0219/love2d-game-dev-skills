@@ -6,7 +6,7 @@ This is an unofficial project. It is not affiliated with OpenAI, Anthropic, LuaJ
 
 ## Codex
 
-For personal use, copy the folder to:
+From the root of the `love2d-game-dev-skills` repository, copy the `lua-luajit` folder to:
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -27,7 +27,7 @@ your-project/
 
 ## Claude Code
 
-For personal use, copy the folder to:
+From the root of the `love2d-game-dev-skills` repository, copy the folder to:
 
 ```sh
 mkdir -p ~/.claude/skills

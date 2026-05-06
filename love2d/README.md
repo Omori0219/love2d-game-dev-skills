@@ -2,6 +2,8 @@
 
 `love2d` is an Agent Skills-compatible skill for AI coding agents such as Codex and Claude Code.
 
+It is distributed as part of the `love2d-game-dev-skills` repository. The sibling `lua-luajit` skill is intended to cover LuaJIT / Lua 5.1 language-level rules.
+
 It provides practical implementation guardrails for building games with LÖVE / Love2D 11.x. The goal is to reduce common AI-generated mistakes such as mixing `love.load` / `love.update` / `love.draw` responsibilities, loading assets every frame, using old `0..255` color values, or writing save logic that bypasses `love.filesystem`.
 
 ## Purpose
@@ -76,7 +78,7 @@ love2d/
 
 ## Codex Setup
 
-For personal use, copy this folder to:
+From the root of this repository, copy this folder to:
 
 ```sh
 mkdir -p ~/.agents/skills
@@ -91,7 +93,7 @@ For a repository-scoped skill, place it under:
 
 ## Claude Code Setup
 
-For personal use, copy this folder to:
+From the root of this repository, copy this folder to:
 
 ```sh
 mkdir -p ~/.claude/skills
